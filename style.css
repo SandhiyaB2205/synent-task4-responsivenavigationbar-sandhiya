@@ -39,3 +39,15 @@ body{
 .nav-links a:hover{
     color:#60a5fa;
 }
+.hamburger{
+    display:none;
+    flex-direction:column;
+    cursor:pointer;
+}
+
+.hamburger span{
+    width:25px;
+    height:3px;
+    background:white;
+    margin:4px;
+}
